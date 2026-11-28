@@ -3,8 +3,8 @@ import pdfplumber
 import glob
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
-from langchain.text_splitter import RecursiveCharacterTextSplitter
-from langchain.docstore.document import Document
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_core.documents import Document
 
 KNOWLEDGE_BASE_DIR = 'knowledge_base'
 VECTOR_STORE_PATH = 'vector_store'
