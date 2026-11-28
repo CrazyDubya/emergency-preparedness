@@ -2,7 +2,7 @@ import os
 import argparse
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
-from langchain.chains import RetrievalQA
+from langchain_classic.chains import RetrievalQA
 from langchain_community.llms import Ollama
 
 VECTOR_STORE_PATH = 'vector_store'

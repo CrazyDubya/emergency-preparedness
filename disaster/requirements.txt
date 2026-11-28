@@ -28,7 +28,10 @@ httpx>=0.24.0
 websockets>=11.0.0
 
 # Optional: semantic search / vector store (build_knowledge_base.py)
-# langchain
+# Install with: pip install -r v3/requirements.txt -c v3/requirements.lock.txt (exact tested, seasoned set)
+# langchain-classic
+# langchain-core
+# langchain-text-splitters
 # langchain-community
 # sentence-transformers
 # faiss-cpu

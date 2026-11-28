@@ -1,7 +1,11 @@
-langchain
-transformers
-sentence-transformers
-faiss-cpu
-pdfplumber
-torch
-langchain-community
+# Top-level pins. Install: pip install -r requirements.txt -c requirements.lock.txt
+# Lock resolved on py3.12 with --exclude-newer 2026-11-14; every pin >=14d old, 0 OSV advisories (checked 2026-11-28).
+langchain-classic==1.0.8
+langchain-core==1.8.0
+langchain-text-splitters==1.1.3
+langchain-community==0.4.2
+transformers==5.23.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.0
+pdfplumber==0.11.10
+torch==2.15.0
